@@ -1,0 +1,6 @@
+{
+  "name": "Geomagnetic Storm TEC ConvLSTM",
+  "description": "Complete Google Colab ConvLSTM project, interactive space-weather TEC simulator, and GitHub-ready repository for geomagnetic storm impact prediction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
